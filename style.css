@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fffde7;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background-color: #4caf50;
+  color: white;
+  padding: 1em;
+}
+
+main {
+  padding: 20px;
+}
+
+form input, form select {
+  padding: 10px;
+  margin: 5px;
+  width: 200px;
+}
+
+form button {
+  padding: 10px 20px;
+  background-color: #ffca28;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 90%;
+}
+
+table, th, td {
+  border: 1px solid #999;
+}
+
+th, td {
+  padding: 10px;
+}
+
+tr.رسمي {
+  background-color: #c8e6c9; /* أخضر فاتح */
+}
+
+tr.خاص {
+  background-color: #b3e5fc; /* أزرق فاتح */
+}
+
+.total-row {
+  background-color: #ffd700;
+  font-weight: bold;
+}
